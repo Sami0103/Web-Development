@@ -1,0 +1,72 @@
+        body{
+            background-color: antiquewhite;
+        }
+        .S1{
+            color: palevioletred;
+            font-size: 20px;
+        }
+        .S2{
+           color: blueviolet;
+           font-size: 20px;
+        }
+        .S3{
+            color: goldenrod;
+            font-size: 20px;
+        }
+        .S4{
+           color: yellowgreen;
+           font-size: 20px;
+        }
+        .S5{
+           color: red;
+           font-size: 20px;
+        }
+        .D1{
+           background-color:pink ;
+        }
+        .D2{
+            background-color: aqua;
+            border: 2px dotted blue;
+        }
+        .D3{
+            background-color: lightgreen;
+            border: 2px solid green;
+        }
+        .D4{
+            background-color: lightgoldenrodyellow;
+            border: 2px dashed orange;
+        }
+        .D5{
+          background-color:orange ;
+        }
+        .H1{
+            font-family: cursive;
+            font-size: 30px;
+            color: purple;
+            text-decoration: underline;
+        }
+        .H2{
+            font-family: cursive;
+            font-size: 30px;
+            color:darkblue;
+            text-decoration: underline;
+        }
+        .H3{
+            font-family: cursive;
+            font-size: 30px;
+            color: darkgreen;
+            text-decoration: underline;
+        }
+        .H4{
+            font-family: cursive;
+            font-size: 30px
+            ;color: orange;
+            text-decoration: underline;
+        }
+        .H5{
+            font-family: cursive;
+            font-size: 30px;
+            color: purple;
+            text-decoration: underline;
+        }
+

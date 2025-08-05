@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: lightpink;">
+    <script>
+        x=23;
+        flag=0;
+
+        if(x<=1)
+        {
+        document.write((x)+" not prime ");
+        }
+        else
+        {
+            for(y=0;y<x;y++)
+            {
+                if(x%y==0){
+                flag=1;
+                break;
+                }
+            }
+        }
+        if(flag==1){
+            document.write((x)+" is prime number");
+        }
+        else{
+            document.write((x)+" is not a prime no");
+        }
+    </script>
+</body>
+</html>

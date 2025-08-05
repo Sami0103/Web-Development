@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+<body style="background-color: aquamarine;">
+    <div class="container">
+        <form methhod="get">
+        <h1 style="text-align: center;color:purple ;"><b> Hospital Appointment Form </b></h1>
+
+        <h2 style="color: blueviolet;"><u> Patient Details </u></h2>
+        <label for="name" class="form-label"> Full Name </label>
+        <div class="form-group">
+            <input type="text" class="form-control" id="name" placeholder="Enter your full name"
+            name="fullname" required>
+        </div>
+        <div class="form-check">
+             <label> Gender </label>
+             <br>
+             <label for="g1" class="form-label"> Male </label>
+            <input type="radio" class="form-check-input" id="g1"
+           name="gender" value="Male">
+           <label for="g2" class="form-label"> Female </label>
+            <input type="radio" class="form-check-input" id="g2"
+           name="gender" value="Female">
+        </div>
+        <div class="form-group">
+            <label for="DOB" class="form-label"> Date of Birth <i class="fa fa-calendar" style="color: lightblue;"></i></label>
+            <input type="date" class="form-control" id="DOB"
+            placeholder="Enter your DOB" name="dob">
+        </div>
+         <div class="form-group">
+            <label for="phone" class="form-label"> Mobile Number <i class="fa fa-phone"style="color: green;"></i> </label>
+            <input type="number" class="form-control" id="phone"
+            placeholder="Enter your Mobile Number" name="phone">
+        </div>
+        <div class="form-group">
+            <label for="email" class="form-label"> Email  <i class="fa fa-envelope-o" style="color: brown;"></i></label>
+            <input type="email" class="form-control" id="email"
+            placeholder="Enter your Email" name="email">
+        </div>
+        <hr>
+          <h2 style="color: blueviolet;"><u> Address Details </u>  <i class="fa fa-address-card-o" style="color: grey"></i></h2>
+        <div class="form-group">
+            <label for="add" class="form-label"> Address </label>
+            <textarea class="form-control" name="address" id="add" placeholder="Enter the address"
+            ></textarea>
+        </div>
+        <h2 style="color: blueviolet;"><u> Appointment Details </u></h2>
+        <div class="form-group">
+        <label> Select Doctor </label>
+        <select type="checkbox" class="form-check">
+            <option selected> --Select </option>
+            <option value="1"> Dr. Meera Sharma: General Medicine </option>
+             <option value="2"> Dr. Rahul Verma: Pediatrics (Child Specialist) </option>
+             <option value="3"> Dr. Neha Kapoor: Dermatology (Skin) </option>
+             <option value="4"> Dr. Amit Khanna: Orthopedics (Bones & Joints) </option>
+       </select>
+        </div>
+        <div class="form-group">
+            <label for="date" class="form-label"> Date of appointment <i class="fa fa-calendar" style="color: blue;"></i></label>
+            <input type="date" class="form-control" id="date"
+            placeholder="Enter date of appointment" name="date">
+        </div>
+        <div class="form-group">
+          <label > Appointment Type: </label><br>
+        <label class="form-label" for="app"> New </label>
+        <input type="checkbox" class="form-check-input" id="app" value="New">
+        <label class="form-label" for="app1"> Follow-Up </label>
+        <input type="checkbox" class="form-check-input" id="app1" value="Follow-up">
+        </div>
+        <hr>
+        <h2 style="color: blueviolet;"><u> Medical Details </u></h2>
+        <div class="form-group">
+            <label> Symptoms </label>
+        <textarea class="form-control" name="symptoms"></textarea>
+         <button class="btn btn-primary" type="submit"> Submit </button>
+         </form>
+        </div>
+</body>

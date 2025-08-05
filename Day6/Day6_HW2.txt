@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color:lightcoral ;">
+    <p style="font-family: cursive;">
+        <ol style="background-color: ;" type="1">
+            <li style="background-color:blueviolet;font-size: large"> Birth and Early Life</li>
+            <p><b>Chhatrapati Shivaji Maharaj</b> was born on <strong>19 February 1630 at the Shivneri Fort</strong>  in present-day Maharashtra. His father, <mark>Shahaji Bhonsle</mark>, was a prominent Maratha general
+            under the Deccan Sultanate, while his mother, <mark>Jijabai</mark>, played a significant role in shaping his character. She instilled in him values of courage, discipline, and 
+            devotion to dharma. The tales of <u>Ramayana and Mahabharata </u>narrated by Jijabai deeply influenced young Shivaji and sowed the seeds of patriotism in him.</p>
+
+            <li style="background-color:blueviolet;">  Oath of Swarajya</li>
+            <p><b>At the age of 15</b, Shivaji took a historic oath at <em>Raireshwar Temple in 1645</em>, pledging to establish Hindavi Swarajya (self-rule for Hindus) and liberate his 
+            people from oppressive foreign and Islamic rulers like the Mughals and Adil Shahis. This moment was a turning point in Indian history, as it marked the 
+            beginning of a revolutionary movement led by a young visionary determined to restore native rule.</p>
+
+            <li style="background-color:blueviolet;">Military Campaign Begins</li>
+            <p> In 1646, Shivaji began his military campaign by capturing <b>Torna Fort</b>, followed by other important forts like <i>Chakan, Purandar, and Kondhana</i>. These early 
+            victories against much stronger forces proved Shivaji’s tactical genius. He built a network of forts in strategic locations across the Sahyadri Hills, 
+            which became the backbone of his kingdom’s defense.</p>
+
+            <li style="background-color:blueviolet;"> Battle with Afzal Khan</li>
+            <p>One of the most dramatic episodes in Shivaji’s life occurred in 1659, when he was challenged by <b>Afzal Khan</b>, a powerful general of the Bijapur Sultanate. 
+            Using clever strategy and hidden weapons, Shivaji killed Afzal Khan during a meeting at Pratapgad Fort. This act of bravery shocked his enemies and 
+            established him as a serious contender in Deccan politics.</p>
+
+            <li style="background-color:blueviolet;"> Conflicts with the Mughals</li>
+            <p>Shivaji’s growing influence brought him into direct conflict with the Mughal Empire, especially with Emperor Aurangzeb. In <b>1664</b>, Shivaji conducted a bold 
+            raid on the wealthy Mughal port city of Surat, weakening Mughal control in the region and demonstrating Maratha power. His repeated victories earned him'
+            respect and fear from both allies and adversaries.</p>
+
+            <li style="background-color:blueviolet;">  Arrest and Escape from Agra</li>
+            <p>In 1666, Shivaji was invited to Agra by Aurangzeb but was insulted and placed under house arrest. Demonstrating immense cleverness, he planned an escape 
+            by hiding himself and his son Sambhaji in fruit baskets. This legendary escape not only saved his life but also humiliated the Mughal court and boosted the
+             morale of the Maratha forces.</p>
+
+            <li style="background-color:blueviolet;"> Coronation as Chhatrapati</li>
+            <p>On 6 June 1674, Shivaji was formally crowned as <em>Chhatrapati (Emperor) at Raigad Fort</em>. The coronation was a grand ceremony steeped in Hindu tradition and
+             marked the formal establishment of the Maratha Empire. Shivaji took steps to strengthen the administration, introduce a fair taxation system, and encourage 
+             trade, agriculture, and justice in his kingdom.</p>
+
+            <li style="background-color:blueviolet;">  Naval Power and Forts</li>
+            <p> Understanding the importance of maritime security, Shivaji built a powerful navy and constructed sea forts like<strong>Sindhudurg, Vijaydurg, and Khanderi</strong> . This
+             made him one of the first Indian rulers to develop a modern navy. He protected the coastline from Portuguese, Siddi, and British invasions, ensuring trade 
+             flourished under his rule.</p>
+
+            <li style="background-color:blueviolet;">  Death and Succession</li>
+            <p> <mark>Chhatrapati Shivaji Maharaj passed away on 3 April 1680 at Raigad Fort</mark>. His death was a great loss to the Maratha Empire, but he had already laid a strong 
+            foundation for his successors. His son Sambhaji took over the reins and continued the fight against the Mughals. Shivaji's vision lived on through the 
+            expansion of the empire under the Peshwas in later years.</p>
+
+            <li style="background-color:blueviolet;">Legacy and Inspiration</li>
+            <p> Shivaji Maharaj’s legacy as a <em>brave warrior, brilliant strategist, and just ruler continues to inspire millions</em>. He was not only a military genius but 
+            also a <u>wise administrator and a visionary leader</u> who stood for justice, freedom, and dharma. Statues, memorials, and forts across India commemorate his 
+            achievements. He is remembered as the embodiment of Swarajya and Hindavi pride, a hero who ignited the spirit of self-rule that would ultimately shape 
+            India’s future.</p>
+        </ol>
+
+        <h2 style="text-align: center;background-color: red;">Important Events of Shivaji Maharaj </h2>
+
+        <table style="background-color: aquamarine;text-align: center;"border=2>
+            <tr>
+                <td>Year</td>
+                <td>Events</td>
+            </tr>
+            <tr>
+                <td>1630</td>
+                <td>Birth of Shivaji Maharaj at Shivneri Fort</td>
+            </tr>
+            <tr>
+                <td>1645</td>
+                <td>Took oath of establishing Hindavi Swarajya</td>
+            </tr>
+            <tr>
+                <td>1646</td>
+                <td>Captured Torna Fort – his first major conquest</td>
+            </tr>
+            <tr>
+                <td>1659</td>
+                <td>Killed Afzal Khan at Pratapgad</td>
+            </tr>
+            <tr>
+                <td>1664</td>
+                <td>Raided Surat, a key Mughal trading port</td>
+            </tr>
+            <tr>
+                <td>1666</td>
+                <td>Arrested in Agra and escaped from house arrest</td>
+            </tr>
+            <tr>
+                <td>1670</td>
+                <td>Recaptured forts lost to Mughals</td>
+            </tr>
+            <tr>
+                <td>1674</td>
+                <td>Coronation as Chhatrapati at Raigad Fort</td>
+            </tr>
+            <tr>
+                <td>1680</td>
+                <td>Death of Shivaji Maharaj at Raigad Fort</td>
+            </tr>
+        </table>
+</body>
+</html>

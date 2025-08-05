@@ -1,0 +1,68 @@
+        body{
+            background-color: antiquewhite;
+        }
+        h1{
+            color: red;
+            background-color: orange;
+        }
+        .S1{
+            background-color: aqua;
+            color:blue;
+            text-align: justify;
+            font-size: 17px;
+            margin:6px;
+        }
+        .S2{
+            background-color: lightgreen;
+            color:green;
+            text-align: justify;
+            margin:6px;
+            padding: 4px;
+        }
+        .S3{
+            background-color: plum;
+            color:purple;
+            text-align: justify;
+            margin:6px;
+            padding: 4px;
+        }
+        .S4{
+            background-color: orange;
+            color:orangered;
+            text-align: justify;
+            margin:6px;
+            padding: 4px;
+        }
+        .S5{
+            background-color: BlanchedAlmond;
+            color:BurlyWood;
+            text-align: justify;
+            margin:6px;
+            padding: 4px;
+        }
+        .D1{
+            background-color: blue;
+            color:black;
+            font-size: 30px;
+        }
+        .D2{
+            background-color: green;
+            color:black;
+            font-size: 30px;
+        }
+        .D3{
+            background-color: purple;
+            color:black;
+            font-size: 30px;
+        }
+        .D4{
+            background-color: orangered;
+            color:black;
+            font-size: 30px;
+        }
+        .D5{
+            background-color: BurlyWood;
+            color:black;
+            font-size: 30px;
+        }
+

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+<body style="background-color: beige;">
+    <div class="container">
+        <form methhod="get">
+        <h1 style="text-align: center;"><b> Driving License Application Form </b></h1>
+
+        <h2><u> Personal Details </u></h2>
+        <label for="name" class="form-label"> Full Name </label>
+        <div class="form-group">
+            <input type="text" class="form-control" id="name" placeholder="Enter your name"
+            name="fullname" required>
+        </div>
+        <div class="form-group">
+            <label for="name2" class="form-label"> Father's / Mother's Name </label>
+            <input type="text" class="form-control" id="name2"
+            placeholder="Enter your Father's / Mother's Name" name="father/mother">
+        </div>
+        <div class="form-group">
+            <label for="DOB" class="form-label"> Date of Birth <i class="fa fa-calendar" style="color: lightblue;"></i></label>
+            <input type="date" class="form-control" id="DOB"
+            placeholder="Enter your DOB" name="dob">
+        </div>
+        <div class="form-check">
+             <label> Gender </label>
+             <br>
+             <label for="g1" class="form-label"> Male </label>
+            <input type="radio" class="form-check-input" id="g1"
+           name="gender" value="Male">
+           <label for="g2" class="form-label"> Female </label>
+            <input type="radio" class="form-check-input" id="g2"
+           name="gender" value="Female">
+        </div>
+
+         <div class="form-group">
+            <label for="phone" class="form-label"> Mobile Number <i class="fa fa-phone"style="color: green;"></i> </label>
+            <input type="number" class="form-control" id="phone"
+            placeholder="Enter your Mobile Number" name="phone">
+        </div>
+        <div class="form-group">
+            <label for="email" class="form-label"> Email  <i class="fa fa-envelope-o" style="color: brown;"></i></label>
+            <input type="email" class="form-control" id="email"
+            placeholder="Enter your Email" name="email">
+        </div>
+        <hr>
+
+        <h2><u> Address Details </u>  <i class="fa fa-address-card-o" style="color: grey"></i></h2>
+        <div class="form-group">
+            <label for="add" class="form-label"> Address </label>
+            <textarea class="form-control" name="address" id="add" placeholder="Enter the address"
+            ></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="file" class="form-label"> Upload Address Proof (Aadhar, Passport, etc.) <i class="fa fa-file-pdf-o" style="color: red"></i>
+            </label>
+            <input type="file" class="form-control" id="file">
+        </div>
+        <hr>
+
+        <h2><u>  License Details  </u></h2>
+        <div class="form-check">
+        <label > Application Type: </label><br>
+        <label class="form-label" for="app"> Learner's </label>
+        <input type="checkbox" class="form-check-input" id="app" value="Learner's">
+        <label class="form-label" for="app1"> Permanent </label>
+        <input type="checkbox" class="form-check-input" id="app1" value="Permanent">
+        <label class="form-label" for="app2"> Renewal </label>
+        <input type="checkbox" class="form-check-input" id="app2" value="Renewal">
+        </div>
+
+        <div class="form-check">
+            <label> Vehicle Type: </label>
+            <label for="v1" class="form-label"> Two-wheeler </label>
+            <input type="checkbox" class="form-check-input" id="v1" name="vtype"
+            value="Two-wheeler">
+            <label for="v2" class="form-label"> Four-wheeler </label>
+            <input type="checkbox" class="form-check-input" id="v2" name="vtype"
+            value="Four-wheeler">
+            <label for="v3" class="form-label"> Both </label>
+            <input type="checkbox" class="form-check-input" id="v3" name="vtype"
+            value="Both">
+        </div>
+
+        <div class="form-check">
+            <label> Gear Type: </label><br>
+            <label for="g1" class="form-label"> With Gear </label>
+            <input type="checkbox" class="form-check-input" id="g1" name="gtype"
+            value="With Gear"><br>
+            <label for="g2" class="form-label"> Without Gear </label>
+            <input type="checkbox" class="form-check-input" id="g2" name="gtype"
+            value="Without Gear"><br>
+        </div>
+        <hr>
+
+        <h2><u> Attach Required Documents </u></h2>
+       <div class="form-group">
+       <label for="photo">Upload Photo <i class="fa fa-file-pdf-o" style="color: red"></i></label>
+       <input type="file" class="form-control" id="photo" name="photo">
+        </div>
+
+        <div class="form-group">
+        <label> Upload signature <i class="fa fa-file-pdf-o" style="color: red;"></i> </label>
+        <input type="file" class="form-control">
+        </div>
+        <button class="btn btn-primary" type="submit"> Submit </button>
+        </form>
+    </div>
+</body>
+</html>
